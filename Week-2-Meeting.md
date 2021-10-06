@@ -1,4 +1,3 @@
-# Week 2 meeting
 ## 01/10/21
 
 ### Supervisor gave summary on project goals and what was expected
