@@ -1,1 +1,0 @@
-Created for easy access to weekly meetings
